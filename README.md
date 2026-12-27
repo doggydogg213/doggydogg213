@@ -1,4 +1,4 @@
-# Pedro Guerra (DoggyDogg)
+# Pedro Henrique Guerra
 
 **AI Engineer | Founder & Full-Stack Developer**
 
@@ -7,6 +7,8 @@
 I build AI-powered SaaS products end to end, from understanding the problem and designing the system to integrating APIs, deploying, and operating the product. I have been freelancing since 2020 and have founded more than five AI-powered SaaS platforms.
 
 I'm open to remote **AI Engineer** and **Forward Deployed Engineer** opportunities across the Americas.
+
+**Start here:** [Real product case studies](https://github.com/doggydogg213/ai-engineering-case-studies) — historical product decisions and sanitized architecture · [Agent Reliability Lab](https://github.com/doggydogg213/agent-reliability-lab) — runnable AI-assisted demonstration with 13 verified tests.
 
 ## What I build
 
@@ -49,6 +51,8 @@ Construyo productos SaaS con IA de principio a fin, desde comprender el problema
 
 Estoy abierto a oportunidades remotas como **AI Engineer** y **Forward Deployed Engineer** en las Américas.
 
+**Empieza aquí:** [Casos de productos reales](https://github.com/doggydogg213/ai-engineering-case-studies) · [Laboratorio de fiabilidad de agentes](https://github.com/doggydogg213/agent-reliability-lab) (demostración asistida por IA).
+
 ### Qué construyo
 
 - **Aplicaciones LLM:** flujos de producto con IA, integraciones de APIs de LLM y experiencias sensibles al contexto.
@@ -87,6 +91,8 @@ Resido en Brasil. Inglés fluido y portugués nativo. [LinkedIn](https://www.lin
 Construo produtos SaaS com IA de ponta a ponta, desde entender o problema e projetar o sistema até integrar APIs, implantar e operar o produto. Trabalho como desenvolvedor independente desde 2020 e fundei mais de cinco plataformas SaaS com IA.
 
 Estou aberto a oportunidades remotas como **AI Engineer** e **Forward Deployed Engineer** nas Américas.
+
+**Comece aqui:** [Cases de produtos reais](https://github.com/doggydogg213/ai-engineering-case-studies) · [Laboratório de confiabilidade de agentes](https://github.com/doggydogg213/agent-reliability-lab) (demonstração assistida por IA).
 
 ### O que construo
 
