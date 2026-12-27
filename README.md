@@ -22,8 +22,8 @@ I'm open to remote **AI Engineer** and **Forward Deployed Engineer** opportuniti
 | Project | What it demonstrates |
 | :--- | :--- |
 | [Personal portfolio](https://devpedro-wine.vercel.app/) | Full-stack product delivery: Next.js, TypeScript, Convex, interactive interfaces and real-time multiplayer experiences. |
-| PetsConecta / VetsConecta | A product I built to connect pet owners with veterinary professionals, with AI-powered experiences. |
-| MeuGestorFinanceiro | A personal finance management product I built with AI capabilities. |
+| [PetsConecta / VetsConecta](https://github.com/doggydogg213/ai-engineering-case-studies#01--petsconecta--vetsconecta) | A product I built to connect pet owners with veterinary professionals, with AI-powered experiences. |
+| [MeuGestorFinanceiro](https://github.com/doggydogg213/ai-engineering-case-studies#02--meugestorfinanceiro) | A personal finance management product I built with AI capabilities. |
 | VestBot | An AI-powered exam-preparation product I built. |
 
 More product overviews are available on my [portfolio](https://devpedro-wine.vercel.app/). Commercial source code remains private; public demonstrations and case studies are kept separate from proprietary projects.
@@ -65,8 +65,8 @@ Estoy abierto a oportunidades remotas como **AI Engineer** y **Forward Deployed 
 | Proyecto | Qué demuestra |
 | :--- | :--- |
 | [Portafolio personal](https://devpedro-wine.vercel.app/) | Entrega full-stack con Next.js, TypeScript, Convex, interfaces interactivas y experiencias multijugador en tiempo real. |
-| PetsConecta / VetsConecta | Producto que construí para conectar a propietarios de mascotas con profesionales veterinarios, con experiencias basadas en IA. |
-| MeuGestorFinanceiro | Producto de gestión de finanzas personales que construí con capacidades de IA. |
+| [PetsConecta / VetsConecta](https://github.com/doggydogg213/ai-engineering-case-studies#01--petsconecta--vetsconecta) | Producto que construí para conectar a propietarios de mascotas con profesionales veterinarios, con experiencias basadas en IA. |
+| [MeuGestorFinanceiro](https://github.com/doggydogg213/ai-engineering-case-studies#02--meugestorfinanceiro) | Producto de gestión de finanzas personales que construí con capacidades de IA. |
 | VestBot | Producto de preparación para exámenes que construí con IA. |
 
 Más información sobre estos productos en mi [portafolio](https://devpedro-wine.vercel.app/). El código fuente comercial es privado; las demostraciones y los estudios de caso públicos se mantienen separados de los proyectos propietarios.
@@ -106,8 +106,8 @@ Estou aberto a oportunidades remotas como **AI Engineer** e **Forward Deployed E
 | Projeto | O que demonstra |
 | :--- | :--- |
 | [Portfólio pessoal](https://devpedro-wine.vercel.app/) | Entrega full-stack com Next.js, TypeScript, Convex, interfaces interativas e experiências multiplayer em tempo real. |
-| PetsConecta / VetsConecta | Produto que construí para conectar tutores de pets a profissionais veterinários, com experiências usando IA. |
-| MeuGestorFinanceiro | Produto de gestão financeira pessoal que construí com recursos de IA. |
+| [PetsConecta / VetsConecta](https://github.com/doggydogg213/ai-engineering-case-studies#01--petsconecta--vetsconecta) | Produto que construí para conectar tutores de pets a profissionais veterinários, com experiências usando IA. |
+| [MeuGestorFinanceiro](https://github.com/doggydogg213/ai-engineering-case-studies#02--meugestorfinanceiro) | Produto de gestão financeira pessoal que construí com recursos de IA. |
 | VestBot | Produto de preparação para provas que construí com IA. |
 
 Mais informações sobre os produtos no meu [portfólio](https://devpedro-wine.vercel.app/). O código-fonte dos produtos comerciais é privado; demonstrações e estudos de caso públicos são separados dos projetos proprietários.
