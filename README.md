@@ -2,9 +2,9 @@
 
 **AI Engineer | Founder & Full-Stack Developer**
 
-[Portfolio](https://devpedro-wine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pedrohenriqueguerra-dev/) · **English** · [Español](#español) · [Português](#português)
+[Portfolio](https://devpedro-wine.vercel.app/?lang=en) · [LinkedIn](https://www.linkedin.com/in/pedrohenriqueguerra-dev/) · **English** · [Español](#español) · [Português](#português)
 
-I build AI-powered SaaS products end to end, from understanding the problem and designing the system to integrating APIs, deploying, and operating the product. I have been freelancing since 2020 and have founded more than five AI-powered SaaS platforms.
+I build AI-powered SaaS products end to end, from understanding the problem and designing the system to integrating APIs, deploying, and operating the product. I have been freelancing since 2020 and have founded AI-powered SaaS products.
 
 I'm open to remote **AI Engineer** and **Forward Deployed Engineer** opportunities across the Americas.
 
@@ -21,13 +21,13 @@ I'm open to remote **AI Engineer** and **Forward Deployed Engineer** opportuniti
 
 | Project | What it demonstrates |
 | :--- | :--- |
-| [Personal portfolio](https://devpedro-wine.vercel.app/) | Full-stack product delivery: Next.js, TypeScript, Convex, interactive interfaces and real-time multiplayer experiences. |
+| [Personal portfolio](https://devpedro-wine.vercel.app/?lang=en) | Full-stack product delivery: Next.js, TypeScript, Convex, interactive interfaces and real-time multiplayer experiences. |
 | [PetsConecta / VetsConecta](https://github.com/doggydogg213/ai-engineering-case-studies#01--petsconecta--vetsconecta) | A product I built to connect pet owners with veterinary professionals, with AI-powered experiences. |
 | [MeuGestorFinanceiro](https://github.com/doggydogg213/ai-engineering-case-studies#02--meugestorfinanceiro) | A personal finance management product I built with AI capabilities. |
 | [Reliable agent workflows (on-demand prototype)](https://github.com/doggydogg213/ai-engineering-case-studies#03--reliable-agent-workflows-on-demand-prototype) | Bounded tool calling, human approval and persisted background jobs with retry and recovery. |
 | VestBot | An AI-powered exam-preparation product I built. |
 
-More product overviews are available on my [portfolio](https://devpedro-wine.vercel.app/). Commercial source code remains private; public demonstrations and case studies are kept separate from proprietary projects.
+More product overviews are available on my [portfolio](https://devpedro-wine.vercel.app/?lang=en). Commercial source code remains private; public demonstrations and case studies are kept separate from proprietary projects.
 
 ## Engineering interests
 
@@ -48,7 +48,7 @@ Based in Brazil. Fluent English and native Portuguese. Open to remote opportunit
 
 **AI Engineer | Fundador y desarrollador full-stack**
 
-Construyo productos SaaS con IA de principio a fin, desde comprender el problema y diseñar el sistema hasta integrar APIs, desplegar y operar el producto. Trabajo de manera independiente desde 2020 y he fundado más de cinco plataformas SaaS con IA.
+Construyo productos SaaS con IA de principio a fin, desde comprender el problema y diseñar el sistema hasta integrar APIs, desplegar y operar el producto. Trabajo de manera independiente desde 2020 y he fundado productos SaaS con IA.
 
 Estoy abierto a oportunidades remotas como **AI Engineer** y **Forward Deployed Engineer** en las Américas.
 
@@ -65,13 +65,13 @@ Estoy abierto a oportunidades remotas como **AI Engineer** y **Forward Deployed 
 
 | Proyecto | Qué demuestra |
 | :--- | :--- |
-| [Portafolio personal](https://devpedro-wine.vercel.app/) | Entrega full-stack con Next.js, TypeScript, Convex, interfaces interactivas y experiencias multijugador en tiempo real. |
+| [Portafolio personal](https://devpedro-wine.vercel.app/?lang=es) | Entrega full-stack con Next.js, TypeScript, Convex, interfaces interactivas y experiencias multijugador en tiempo real. |
 | [PetsConecta / VetsConecta](https://github.com/doggydogg213/ai-engineering-case-studies#01--petsconecta--vetsconecta) | Producto que construí para conectar a propietarios de mascotas con profesionales veterinarios, con experiencias basadas en IA. |
 | [MeuGestorFinanceiro](https://github.com/doggydogg213/ai-engineering-case-studies#02--meugestorfinanceiro) | Producto de gestión de finanzas personales que construí con capacidades de IA. |
 | [Flujos de agentes fiables (prototipo bajo demanda)](https://github.com/doggydogg213/ai-engineering-case-studies#03--reliable-agent-workflows-on-demand-prototype) | Tool calling acotado, aprobación humana y trabajos en segundo plano persistidos con reintentos y recuperación. |
 | VestBot | Producto de preparación para exámenes que construí con IA. |
 
-Más información sobre estos productos en mi [portafolio](https://devpedro-wine.vercel.app/). El código fuente comercial es privado; las demostraciones y los estudios de caso públicos se mantienen separados de los proyectos propietarios.
+Más información sobre estos productos en mi [portafolio](https://devpedro-wine.vercel.app/?lang=es). El código fuente comercial es privado; las demostraciones y los estudios de caso públicos se mantienen separados de los proyectos propietarios.
 
 ### Intereses de ingeniería
 
@@ -79,7 +79,7 @@ Diseño de aplicaciones LLM, RAG, MCP, tool calling, context engineering, evals,
 
 Parto del problema del usuario, no solo de la tecnología. Me importa construir el sistema adecuado, hacer explícitas las decisiones y entregar soluciones que funcionen en el mundo real.
 
-Resido en Brasil. Inglés fluido y portugués nativo. [LinkedIn](https://www.linkedin.com/in/pedrohenriqueguerra-dev/) · [Portafolio](https://devpedro-wine.vercel.app/)
+Resido en Brasil. Inglés fluido y portugués nativo. [LinkedIn](https://www.linkedin.com/in/pedrohenriqueguerra-dev/) · [Portafolio](https://devpedro-wine.vercel.app/?lang=es)
 
 </details>
 
@@ -90,7 +90,7 @@ Resido en Brasil. Inglés fluido y portugués nativo. [LinkedIn](https://www.lin
 
 **AI Engineer | Fundador e desenvolvedor full-stack**
 
-Construo produtos SaaS com IA de ponta a ponta, desde entender o problema e projetar o sistema até integrar APIs, implantar e operar o produto. Trabalho como desenvolvedor independente desde 2020 e fundei mais de cinco plataformas SaaS com IA.
+Construo produtos SaaS com IA de ponta a ponta, desde entender o problema e projetar o sistema até integrar APIs, implantar e operar o produto. Trabalho como desenvolvedor independente desde 2020 e fundei produtos SaaS com IA.
 
 Estou aberto a oportunidades remotas como **AI Engineer** e **Forward Deployed Engineer** nas Américas.
 
@@ -107,13 +107,13 @@ Estou aberto a oportunidades remotas como **AI Engineer** e **Forward Deployed E
 
 | Projeto | O que demonstra |
 | :--- | :--- |
-| [Portfólio pessoal](https://devpedro-wine.vercel.app/) | Entrega full-stack com Next.js, TypeScript, Convex, interfaces interativas e experiências multiplayer em tempo real. |
+| [Portfólio pessoal](https://devpedro-wine.vercel.app/?lang=pt-BR) | Entrega full-stack com Next.js, TypeScript, Convex, interfaces interativas e experiências multiplayer em tempo real. |
 | [PetsConecta / VetsConecta](https://github.com/doggydogg213/ai-engineering-case-studies#01--petsconecta--vetsconecta) | Produto que construí para conectar tutores de pets a profissionais veterinários, com experiências usando IA. |
 | [MeuGestorFinanceiro](https://github.com/doggydogg213/ai-engineering-case-studies#02--meugestorfinanceiro) | Produto de gestão financeira pessoal que construí com recursos de IA. |
 | [Fluxos de agentes confiáveis (protótipo sob demanda)](https://github.com/doggydogg213/ai-engineering-case-studies#03--reliable-agent-workflows-on-demand-prototype) | Tool calling com limite de rodadas, aprovação humana e tarefas persistidas em segundo plano com retentativas e recuperação. |
 | VestBot | Produto de preparação para provas que construí com IA. |
 
-Mais informações sobre os produtos no meu [portfólio](https://devpedro-wine.vercel.app/). O código-fonte dos produtos comerciais é privado; demonstrações e estudos de caso públicos são separados dos projetos proprietários.
+Mais informações sobre os produtos no meu [portfólio](https://devpedro-wine.vercel.app/?lang=pt-BR). O código-fonte dos produtos comerciais é privado; demonstrações e estudos de caso públicos são separados dos projetos proprietários.
 
 ### Interesses de engenharia
 
@@ -121,6 +121,6 @@ Design de aplicações LLM, RAG, MCP, tool calling, context engineering, evals, 
 
 Parto do problema do usuário, não só da tecnologia. Importa construir o sistema certo, explicitar decisões e entregar soluções que funcionem no mundo real.
 
-Brasil. Inglês fluente e português nativo. [LinkedIn](https://www.linkedin.com/in/pedrohenriqueguerra-dev/) · [Portfólio](https://devpedro-wine.vercel.app/)
+Brasil. Inglês fluente e português nativo. [LinkedIn](https://www.linkedin.com/in/pedrohenriqueguerra-dev/) · [Portfólio](https://devpedro-wine.vercel.app/?lang=pt-BR)
 
 </details>
